@@ -1,0 +1,16 @@
+C:\Users\JA\source\repos\Knjiznica\obj\Debug\Knjiznica.csproj.AssemblyReference.cache
+C:\Users\JA\source\repos\Knjiznica\obj\Debug\Knjiznica.csproj.SuggestedBindingRedirects.cache
+C:\Users\JA\source\repos\Knjiznica\obj\Debug\Knjiznica.Forme.Ucenici.resources
+C:\Users\JA\source\repos\Knjiznica\obj\Debug\Knjiznica.Properties.Resources.resources
+C:\Users\JA\source\repos\Knjiznica\obj\Debug\Knjiznica.csproj.GenerateResource.cache
+C:\Users\JA\source\repos\Knjiznica\obj\Debug\Knjiznica.csproj.CoreCompileInputs.cache
+C:\Users\JA\source\repos\Knjiznica\bin\Debug\Knjiznica.exe.config
+C:\Users\JA\source\repos\Knjiznica\bin\Debug\Knjiznica.exe
+C:\Users\JA\source\repos\Knjiznica\bin\Debug\Knjiznica.pdb
+C:\Users\JA\source\repos\Knjiznica\obj\Debug\Knjiznica.exe
+C:\Users\JA\source\repos\Knjiznica\obj\Debug\Knjiznica.pdb
+C:\Users\JA\source\repos\Knjiznica\obj\Debug\Knjiznica.Forme.DetaljiPosudbe.resources
+C:\Users\JA\source\repos\Knjiznica\obj\Debug\Knjiznica.Forme.DetaljiUcenika.resources
+C:\Users\JA\source\repos\Knjiznica\obj\Debug\Knjiznica.Forme.Knjige.resources
+C:\Users\JA\source\repos\Knjiznica\obj\Debug\Knjiznica.Forme.frmKnjiznica.resources
+C:\Users\JA\source\repos\Knjiznica\obj\Debug\Knjiznica.Forme.DetaljiKnjige.resources
